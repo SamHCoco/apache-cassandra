@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: apache-cassandra
+  output:
+    ansi:
+      enabled: ALWAYS
+
+server:
+  port: 9000
